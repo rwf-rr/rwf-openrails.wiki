@@ -6,6 +6,6 @@ In alphabetical order:
 
 * Canada - see [[North America]]
 * [[North America]]
-* United States of America - See [[North America]]
+* United States of America (USA, US) - See [[North America]]
 
 ***
