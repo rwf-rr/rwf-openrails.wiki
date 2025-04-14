@@ -21,5 +21,8 @@ Only the weight of the empty car is applied at the wheel to calculate the derail
 
 In the real world, the weight of the adjacent car also rests on the axles on the side of the empty car, and thus the weight at the wheels is higher.
 
+There is now easy fix.
+Using the proper values for a middle car (eg. `NumWheels ( 2 )` or `ORTSNumberAxles ( 2 )`) reduces the number of derailments, but does not eliminate them. Note that for values less than `6`, `NumWheels` is actually taken as number-of-axles (this is MSTS legacy behaviour).
+
 See also the discussion at [TrainSim.com](https://www.trainsim.com/forums/forum/open-rails/open-rails-discussion/2316088-problems-with-trainsimulations-bnsf-scenic-subdivision-demo-route?p=2316571#post2316571).
 
