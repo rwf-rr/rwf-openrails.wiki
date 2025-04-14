@@ -6,6 +6,10 @@ This page provides Open Rails Train Simulator info that is specific to North Ame
 
 # General Tips & Tricks
 
+### DPU Operations
+
+* `ORTSDPBrakeSynchronization ( "Apply, Release, Emergency, Independent" )` \
+  All locomotives, leaders and remotes, need the above for the brakes to work in sync with the lead.
 
 # Route Specific Tips
 
