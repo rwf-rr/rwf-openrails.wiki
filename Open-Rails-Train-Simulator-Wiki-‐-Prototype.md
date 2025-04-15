@@ -4,6 +4,7 @@ This is a prototype - see [[Home]].
 
 * [[General Info]]
 * [[Regional Info]]
+* [[Developer Info]]
 
 
 ***
